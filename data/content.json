@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:21:33.583Z",
+  "updatedAt": "2026-12-08T09:22:13.306Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -410,12 +410,12 @@
         {
           "id": "p1",
           "style": "lead",
-          "text": "Canopy Nepal didn't begin with a perfect plan. It began with frustration! Our founder, Mohit Rauniyar, grew up in a school system that didn't allow him to question, create, or think critically. Classrooms were rigid and memorization was rewarded. Creativity was treated like a distraction. That frustration stayed with him, not as resentment, but as fuel."
+          "text": "Canopy Nepal didn't begin with a perfect plan. It began with frustration! "
         },
         {
           "id": "p3",
           "style": "body",
-          "text": "In 2010, while working with the Nepal Children's Education Project (NCEP), Mohit saw firsthand how deep the crisis went. Public schools were overcrowded, under-resourced, and often inaccessible to the very children who needed them most. He began to understand the scale of the challenge, how access was only half the battle."
+          "text": "Our founder, Mohit Rauniyar, grew up in a school system that didn't allow him to question, create, or think critically. Classrooms were rigid and memorization was rewarded. Creativity was treated like a distraction. That frustration stayed with him, not as resentment, but as fuel. \n\nIn 2010, while working with the Nepal Children's Education Project (NCEP), Mohit saw firsthand how deep the crisis went. Public schools were overcrowded, under-resourced, and often inaccessible to the very children who needed them most. He began to understand the scale of the challenge, how access was only half the battle."
         },
         {
           "id": "p4",
@@ -426,6 +426,11 @@
           "id": "p5",
           "style": "body",
           "text": "So in 2015, Canopy Nepal was born, built on the belief that true educational equity means giving every child not just a seat in the classroom, but a reason to stay. Canopy combined scholarships to increase access with a bold idea: story-based learning that brings education to life and puts students at the center of their narrative. Education platforms, NCEP and Bloom, where Mohit started his educator journey from, are now some of Canopy's biggest partners. For Mohit, it was never just about fixing the system; it was about building the kind of education he wished he had."
+        },
+        {
+          "id": "vg5p0cq8",
+          "text": "",
+          "style": "body"
         }
       ]
     },
