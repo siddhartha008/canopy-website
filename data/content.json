@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:25:08.665Z",
+  "updatedAt": "2026-12-17T04:01:00.206Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -410,12 +410,17 @@
         {
           "id": "p1",
           "style": "lead",
-          "text": "Canopy Nepal didn't begin with a perfect plan. It began with frustration! "
+          "text": "Canopy Nepal didn't begin with a perfect plan. It began with frustration!"
+        },
+        {
+          "id": "p2",
+          "style": "body",
+          "text": "Our founder, Mohit Rauniyar, grew up in a school system that didn't allow him to question, create, or think critically. Classrooms were rigid and memorization was rewarded. Creativity was treated like a distraction. That frustration stayed with him, not as resentment, but as fuel."
         },
         {
           "id": "p3",
           "style": "body",
-          "text": "Our founder, Mohit Rauniyar, grew up in a school system that didn't allow him to question, create, or think critically. Classrooms were rigid and memorization was rewarded. Creativity was treated like a distraction. That frustration stayed with him, not as resentment, but as fuel. \n\nIn 2010, while working with the Nepal Children's Education Project (NCEP), Mohit saw firsthand how deep the crisis went. Public schools were overcrowded, under-resourced, and often inaccessible to the very children who needed them most. He began to understand the scale of the challenge, how access was only half the battle."
+          "text": "In 2010, while working with the Nepal Children's Education Project (NCEP), Mohit saw firsthand how deep the crisis went. Public schools were overcrowded, under-resourced, and often inaccessible to the very children who needed them most. He began to understand the scale of the challenge, how access was only half the battle."
         },
         {
           "id": "p4",
@@ -425,12 +430,12 @@
         {
           "id": "p5",
           "style": "body",
-          "text": "So in 2015, Canopy Nepal was born, built on the belief that true educational equity means giving every child not just a seat in the classroom, but a reason to stay. Canopy combined scholarships to increase access with a bold idea: story-based learning that brings education to life and puts students at the center of their narrative. Education platforms, NCEP and Bloom, where Mohit started his educator journey from, are now some of Canopy's biggest partners. For Mohit, it was never just about fixing the system; it was about building the kind of education he wished he had."
+          "text": "So in 2015, Canopy Nepal was born, built on the belief that true educational equity means giving every child not just a seat in the classroom, but a reason to stay. Canopy combined scholarships to increase access with a bold idea: story-based learning that brings education to life and puts students at the center of their narrative. Education platforms, NCEP and Bloom, where Mohit started his educator journey from, are now some of Canopy's biggest partners."
         },
         {
-          "id": "vg5p0cq8",
-          "text": "",
-          "style": "body"
+          "id": "p6",
+          "style": "emphasis",
+          "text": "For Mohit, it was never just about fixing the system; it was about building the kind of education he wished he had."
         }
       ]
     },
@@ -474,7 +479,7 @@
         {
           "id": "4",
           "name": "Usha Malla",
-          "title": "Finance, Legal & Admin Officer",
+          "title": "Finance & Admin Manager",
           "category": "CORE TEAM",
           "image": "team/all/Usha.png",
           "description": "Manages budgets, payments, and reports, ensuring Canopy's financial integrity with timely reconciliations, audit readiness, and clear communication of budget performance across all departments and proposals.",
@@ -1149,7 +1154,9 @@
       "paragraphs": [
         "Katha Bunaun, which translates to \"Weaving Stories,\" is Canopy Nepal's signature story-based learning program that brings classrooms to life.",
         "Through interactive sessions, students explore language, identity, values, creativity, self-expression and critical thinking by crafting and sharing stories. Whether it's a tale about their village, a dream for the future, or a social issue they care about, students learn to express themselves with confidence and curiosity.",
-        "Katha Bunaun isn't just about storytelling, it's about building the foundational skills that traditional classrooms often overlook: empathy, communication, collaboration, and voice. Designed to align with local curriculum and delivered in partnership with teachers and local governments, Katha Bunaun is Nepal's only storytelling program that creates a new kind of classroom, one where every child has the space to imagine, reflect, and speak up. Because when students tell their own stories, they start to believe in their own power."
+        "Katha Bunaun isn't just about storytelling, it's about building the foundational skills that traditional classrooms often overlook: empathy, communication, collaboration, and voice.",
+        "Designed to align with local curriculum and delivered in partnership with teachers and local governments, Katha Bunaun is Nepal's only storytelling program that creates a new kind of classroom, one where every child has the space to imagine, reflect, and speak up.",
+        "Because when students tell their own stories, they start to believe in their own power."
       ],
       "lifecycleTitle": "Katha Bunaun Incorporation in the System",
       "lifecycleImage": "kbImpact.svg",
