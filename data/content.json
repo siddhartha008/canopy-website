@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:01:23.593Z",
+  "updatedAt": "2026-12-25T06:52:21.971Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -446,7 +446,7 @@
         "FACILATORS AND FIELD VOLUNTEERS",
         "VOLUNTEERS"
       ],
-      "facilitatorNote": "Facilitators and Field Volunteers run engaging storytelling sessions, mentor students, track progress, and provide on ground support, ensuring students thrive both inside and outside the classroom.",
+      "facilitatorNote": "Facilitators and Field Volunteers run engaging storytelling sessions, mentor students, track progress, and provide on-the-ground support—ensuring students thrive both inside and outside the classroom.",
       "volunteerNote": "We are proud to present our volunteers who have joined us from different parts of the world and help increase our impact in Nepal.",
       "members": [
         {
@@ -479,7 +479,7 @@
         {
           "id": "4",
           "name": "Usha Malla",
-          "title": "Finance & Admin Manager",
+          "title": "Finance, Legal & Admin Officer",
           "category": "CORE TEAM",
           "image": "team/all/Usha.png",
           "description": "Manages budgets, payments, and reports, ensuring Canopy's financial integrity with timely reconciliations, audit readiness, and clear communication of budget performance across all departments and proposals.",
@@ -514,8 +514,8 @@
         },
         {
           "id": "8",
-          "name": "Dakshita Karki",
-          "title": "Communication Officer",
+          "name": "Jenisha Joshi",
+          "title": "Communication Associate",
           "category": "CORE TEAM",
           "image": "team/all/Dakshita.png",
           "description": "Leads Canopy's digital storytelling and branding, managing content creation, press outreach, and engagement strategies to increase visibility, share success stories, and build a strong online presence.",
@@ -990,6 +990,15 @@
           "linkedin": ""
         },
         {
+          "id": "w3rrccp3",
+          "name": "Deepti KC",
+          "title": "USA",
+          "category": "ADVISORY BOARD",
+          "image": "/media/uploads/1798181400505.png",
+          "description": "Deepti is a global fundraising leader with over a decade of experience securing major gifts, institutional grants, and multimillion-dollar philanthropic partnerships. She specializes in building strong donor systems and translating program impact into compelling cases for support. Outside work, she is a yoga enthusiast and avid traveler.",
+          "linkedin": ""
+        },
+        {
           "id": "b23",
           "name": "Foteini Giannopoulou",
           "title": "USA",
@@ -1005,6 +1014,15 @@
           "category": "ADVISORY BOARD",
           "image": "team/advisoryboard/Heather.png",
           "description": "Heather helped launch Canopy's Katha Bunaun program in 2017 and continues to champion its mission. With years of experience in youth development and literacy, she now lives in Seattle and works as a Senior Onboarding Specialist.",
+          "linkedin": ""
+        },
+        {
+          "id": "j80ttv2t",
+          "name": "Hitesh Sharma",
+          "title": "USA",
+          "category": "ADVISORY BOARD",
+          "image": "/media/uploads/1798181497106.png",
+          "description": "Hitesh is a private equity and venture secondaries investor at Capital Dynamics in New York City and previously worked as an investment analyst at BlackRock. He serves on the board of OUT Investors, volunteers with NYPACE, and is a Young Fellow at both Asia Society New York and The LGBTQ Center. He holds degrees from Goshen College and Brandeis University.",
           "linkedin": ""
         },
         {
