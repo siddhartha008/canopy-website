@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:56:47.147Z",
+  "updatedAt": "2026-12-25T06:58:24.792Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -466,6 +466,15 @@
           "image": "team/all/Monal.png",
           "description": "Leads Canopy's vision, partnerships, and fundraising strategy—steering growth, building global relationships, and amplifying the organization's voice through thought leadership, board support, and international representation.",
           "linkedin": "http://www.linkedin.com/in/monal-bhattarai-bb3261194"
+        },
+        {
+          "id": "0qpkbbpx",
+          "name": "Angirash Karki",
+          "title": "Executive Director",
+          "category": "CORE TEAM",
+          "image": "/media/uploads/1798181899152.png",
+          "description": "Ensures Canopy operates smoothly by overseeing compliance, HR, finance, and risk management while building strong government partnerships and driving internal systems for staff performance and operational excellence.",
+          "linkedin": ""
         },
         {
           "id": "3",
