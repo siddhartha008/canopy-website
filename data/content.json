@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:58:55.629Z",
+  "updatedAt": "2026-12-25T07:17:03.085Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -468,15 +468,6 @@
           "linkedin": "http://www.linkedin.com/in/monal-bhattarai-bb3261194"
         },
         {
-          "id": "0qpkbbpx",
-          "name": "Angirash Karki",
-          "title": "Executive Director",
-          "category": "CORE TEAM",
-          "image": "/media/uploads/1798181899152.png",
-          "description": "Ensures Canopy operates smoothly by overseeing compliance, HR, finance, and risk management while building strong government partnerships and driving internal systems for staff performance and operational excellence.",
-          "linkedin": "https://www.linkedin.com/in/angirash-karki/"
-        },
-        {
           "id": "3",
           "name": "Anjula Joshi",
           "title": "Program Coordinator",
@@ -524,11 +515,11 @@
         {
           "id": "8",
           "name": "Jenisha Joshi",
-          "title": "Communication Associate",
+          "title": "Communications Associate",
           "category": "CORE TEAM",
-          "image": "team/all/Dakshita.png",
+          "image": "/media/uploads/1798183017246.png",
           "description": "Leads Canopy's digital storytelling and branding, managing content creation, press outreach, and engagement strategies to increase visibility, share success stories, and build a strong online presence.",
-          "linkedin": "https://www.linkedin.com/in/dakshita-karki-a9591136b/"
+          "linkedin": ""
         },
         {
           "id": "9",
@@ -936,15 +927,6 @@
           "linkedin": ""
         },
         {
-          "id": "ps0clwrm",
-          "name": "Sujan Kayasta",
-          "title": "Nepal",
-          "category": "ADVISORY BOARD",
-          "image": "/media/uploads/1798181801983.png",
-          "description": "Sujan is the CEO of Thames International College and has over 16 years of experience in higher education and institutional development in Nepal. He has helped advance liberal education, student-centered learning, and holistic development at Thames and also serves on the Management Committee of Ullens School Kathmandu. He holds degrees from Webster University and Regent’s College London.",
-          "linkedin": ""
-        },
-        {
           "id": "b26",
           "name": "Yukta Bajracharya",
           "title": "Nepal",
@@ -1008,15 +990,6 @@
           "linkedin": ""
         },
         {
-          "id": "w3rrccp3",
-          "name": "Deepti KC",
-          "title": "USA",
-          "category": "ADVISORY BOARD",
-          "image": "/media/uploads/1798181400505.png",
-          "description": "Deepti is a global fundraising leader with over a decade of experience securing major gifts, institutional grants, and multimillion-dollar philanthropic partnerships. She specializes in building strong donor systems and translating program impact into compelling cases for support. Outside work, she is a yoga enthusiast and avid traveler.",
-          "linkedin": ""
-        },
-        {
           "id": "b23",
           "name": "Foteini Giannopoulou",
           "title": "USA",
@@ -1032,24 +1005,6 @@
           "category": "ADVISORY BOARD",
           "image": "team/advisoryboard/Heather.png",
           "description": "Heather helped launch Canopy's Katha Bunaun program in 2017 and continues to champion its mission. With years of experience in youth development and literacy, she now lives in Seattle and works as a Senior Onboarding Specialist.",
-          "linkedin": ""
-        },
-        {
-          "id": "j80ttv2t",
-          "name": "Hitesh Sharma",
-          "title": "USA",
-          "category": "ADVISORY BOARD",
-          "image": "/media/uploads/1798181497106.png",
-          "description": "Hitesh is a private equity and venture secondaries investor at Capital Dynamics in New York City and previously worked as an investment analyst at BlackRock. He serves on the board of OUT Investors, volunteers with NYPACE, and is a Young Fellow at both Asia Society New York and The LGBTQ Center. He holds degrees from Goshen College and Brandeis University.",
-          "linkedin": ""
-        },
-        {
-          "id": "8e54tz2v",
-          "name": "Maimoona Junjunia",
-          "title": "Qatar",
-          "category": "ADVISORY BOARD",
-          "image": "/media/uploads/1798181713167.png",
-          "description": "Maimoona is a Research and Policy Associate at WISE, where she works on education policy, system resilience, and equity in learning outcomes. She previously led impact programming at The Conduit Club London and currently advises ZNotes, an EdTech platform reaching over 7 million learners globally. She holds a BSc in Business Management from King’s College London.",
           "linkedin": ""
         },
         {
