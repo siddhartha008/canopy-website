@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:52:21.971Z",
+  "updatedAt": "2026-12-25T06:56:18.273Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -927,6 +927,15 @@
           "linkedin": ""
         },
         {
+          "id": "ps0clwrm",
+          "name": "Sujan Kayasta",
+          "title": "Nepal",
+          "category": "ADVISORY BOARD",
+          "image": "/media/uploads/1798181759639.png",
+          "description": "Sujan is the CEO of Thames International College and has over 16 years of experience in higher education and institutional development in Nepal. He has helped advance liberal education, student-centered learning, and holistic development at Thames and also serves on the Management Committee of Ullens School Kathmandu. He holds degrees from Webster University and Regent’s College London.",
+          "linkedin": ""
+        },
+        {
           "id": "b26",
           "name": "Yukta Bajracharya",
           "title": "Nepal",
@@ -1023,6 +1032,15 @@
           "category": "ADVISORY BOARD",
           "image": "/media/uploads/1798181497106.png",
           "description": "Hitesh is a private equity and venture secondaries investor at Capital Dynamics in New York City and previously worked as an investment analyst at BlackRock. He serves on the board of OUT Investors, volunteers with NYPACE, and is a Young Fellow at both Asia Society New York and The LGBTQ Center. He holds degrees from Goshen College and Brandeis University.",
+          "linkedin": ""
+        },
+        {
+          "id": "8e54tz2v",
+          "name": "Maimoona Junjunia",
+          "title": "Qatar",
+          "category": "ADVISORY BOARD",
+          "image": "/media/uploads/1798181713167.png",
+          "description": "Maimoona is a Research and Policy Associate at WISE, where she works on education policy, system resilience, and equity in learning outcomes. She previously led impact programming at The Conduit Club London and currently advises ZNotes, an EdTech platform reaching over 7 million learners globally. She holds a BSc in Business Management from King’s College London.",
           "linkedin": ""
         },
         {
