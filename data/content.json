@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:17:03.085Z",
+  "updatedAt": "2026-12-30T07:47:25.545Z",
   "content": {
     "site": {
       "logo": "logo.svg",
@@ -514,12 +514,12 @@
         },
         {
           "id": "8",
-          "name": "Jenisha Joshi",
-          "title": "Communications Associate",
+          "name": "Dakshita Karki",
+          "title": "Communication Officer",
           "category": "CORE TEAM",
-          "image": "/media/uploads/1798183017246.png",
+          "image": "team/all/Dakshita.png",
           "description": "Leads Canopy's digital storytelling and branding, managing content creation, press outreach, and engagement strategies to increase visibility, share success stories, and build a strong online presence.",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/dakshita-karki-a9591136b/"
         },
         {
           "id": "9",
@@ -1731,6 +1731,13 @@
           "visible": true,
           "intro": "Every year, we highlight our work and achievements to share with our supporters – individuals, multinational corporations, international organizations, and local allies – who make our work possible.",
           "items": [
+            {
+              "id": "eocx12xc",
+              "title": "Annual Report 2026",
+              "cover": "/media/uploads/1798616722583.png",
+              "file": "/media/uploads/1798616839981.pdf",
+              "label": "2026"
+            },
             {
               "id": "ar25",
               "title": "Annual Report 2025",
